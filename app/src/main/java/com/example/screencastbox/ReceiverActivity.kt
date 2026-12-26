@@ -79,16 +79,10 @@ class ReceiverActivity : AppCompatActivity(), SurfaceHolder.Callback {
 
     private fun buildWaitingText(): String {
         val ip = getLocalIp()
-        return "ScreenCastBox – Prijímač pripravený
-
-" +
-            "IP adresa Android boxu: $ip
-" +
-            "Otvor aplikáciu v telefóne (box sa nájde automaticky)
-
-" +
-            "Tip: Pri prehrávaní môžeš aplikáciu ovládať TV ovládačom.
-" +
+        return "ScreenCastBox – Prijímač pripravený\n\n" +
+            "IP adresa Android boxu: $ip\n" +
+            "Otvor aplikáciu v telefóne (box sa nájde automaticky)\n\n" +
+            "Tip: Pri prehrávaní môžeš aplikáciu ovládať TV ovládačom.\n" +
             "Dvojitým stlačením SPÄŤ ukončíš prijímač."
     }
 

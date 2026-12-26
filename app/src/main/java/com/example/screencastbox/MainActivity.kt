@@ -180,8 +180,7 @@ class MainActivity : AppCompatActivity() {
         }
 
         val btnPickApp = createStyledButton(
-            label = "VYBRAŤ APPKU A ZDIEĽAŤ NA TV
-(Ostane na TV aj po stlačení stredného tlačidla)",
+            label = "VYBRAŤ APPKU A ZDIEĽAŤ NA TV\n(Ostane na TV aj po stlačení stredného tlačidla)",
             bgHex = "#4F46E5"
         ) {
             ensureShizukuAndPickApp()
